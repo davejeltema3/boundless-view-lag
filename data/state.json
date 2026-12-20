@@ -1,11 +1,11 @@
 {
- "ts": "2026-12-19T23:07:53+00:00",
+ "ts": "2026-12-20T01:50:52+00:00",
  "channel_public": {
   "viewCount": 4894344,
   "subscriberCount": 82300,
   "videoCount": 107
  },
- "catalog_views": 4951518,
+ "catalog_views": 4951936,
  "catalog_size": 127,
  "public": {
   "k0KinMspVtc": [
@@ -44,17 +44,17 @@
    115
   ],
   "i81vb9e-eLQ": [
-   4472,
+   4474,
    69,
    26
   ],
   "RlQil5WF9qA": [
-   13740,
-   352,
+   13742,
+   353,
    72
   ],
   "Em9N1Olapso": [
-   31522,
+   31524,
    817,
    264
   ],
@@ -89,7 +89,7 @@
    0
   ],
   "BZVICN8caOE": [
-   80539,
+   80541,
    1917,
    214
   ],
@@ -124,7 +124,7 @@
    105
   ],
   "m63VSyZiEsA": [
-   9566,
+   9567,
    629,
    104
   ],
@@ -144,7 +144,7 @@
    70
   ],
   "IF7-cQ8hMk0": [
-   12476,
+   12477,
    624,
    133
   ],
@@ -159,7 +159,7 @@
    162
   ],
   "l7vEZISBtmg": [
-   21018,
+   21022,
    1282,
    124
   ],
@@ -204,12 +204,12 @@
    160
   ],
   "rKKeLVYXlUU": [
-   14800,
+   14801,
    951,
    123
   ],
   "LrIr93kC9mc": [
-   74085,
+   74094,
    3810,
    442
   ],
@@ -224,7 +224,7 @@
    95
   ],
   "JO2JSj3JU48": [
-   556294,
+   556315,
    20646,
    1446
   ],
@@ -234,17 +234,17 @@
    110
   ],
   "d3PVbDSP8m8": [
-   130620,
+   130628,
    8354,
    1842
   ],
   "3MtsASdntAc": [
-   36944,
+   36945,
    2283,
    701
   ],
   "3HHctWZf7MM": [
-   20447,
+   20449,
    1206,
    165
   ],
@@ -264,7 +264,7 @@
    212
   ],
   "f0OZI3K36DQ": [
-   36028,
+   36030,
    1901,
    230
   ],
@@ -299,12 +299,12 @@
    54
   ],
   "xuzTW5S-8uc": [
-   30113,
+   30116,
    1504,
    395
   ],
   "swaKs3uM4NQ": [
-   191390,
+   191392,
    11163,
    2212
   ],
@@ -324,7 +324,7 @@
    115
   ],
   "NHKW4sOSwT0": [
-   32691,
+   32692,
    2297,
    897
   ],
@@ -339,7 +339,7 @@
    261
   ],
   "wdMlBGGs4Sk": [
-   22238,
+   22236,
    1959,
    924
   ],
@@ -349,9 +349,9 @@
    767
   ],
   "Q5-kOGAdBmI": [
-   890662,
-   37374,
-   6861
+   890864,
+   37376,
+   6860
   ],
   "spM0FKlDBUA": [
    7457,
@@ -434,7 +434,7 @@
    10
   ],
   "f-tug0l-d7U": [
-   114358,
+   114360,
    7187,
    733
   ],
@@ -464,7 +464,7 @@
    136
   ],
   "rTkdY2ucJtM": [
-   58244,
+   58243,
    753,
    331
   ],
@@ -479,7 +479,7 @@
    708
   ],
   "nP_33Ry20MM": [
-   6460,
+   6461,
    385,
    67
   ],
@@ -494,7 +494,7 @@
    79
   ],
   "635ZL8nTsD8": [
-   60620,
+   60622,
    2527,
    409
   ],
@@ -509,18 +509,18 @@
    134
   ],
   "gRPJd1xSRyo": [
-   632020,
-   37405,
+   632131,
+   37406,
    15922
   ],
   "WU-jT7WO2eA": [
    21591,
-   3042,
+   3043,
    254
   ],
   "vvNXOJUfg3I": [
-   358460,
-   23933,
+   358469,
+   23934,
    3491
   ],
   "paYgxMQxvig": [
@@ -584,22 +584,22 @@
    588
   ],
   "qsXdeHaRFrA": [
-   14086,
+   14088,
    394,
    38
   ],
   "4X5lLrOu4GE": [
-   66744,
+   66754,
    2661,
    97
   ],
   "ZUuudT9Vn_w": [
-   146021,
-   4628,
+   146029,
+   4629,
    154
   ],
   "waKgJnhaubs": [
-   128516,
+   128522,
    7557,
    232
   ],
@@ -614,7 +614,7 @@
    8
   ],
   "113zkfI_OyQ": [
-   5822,
+   5826,
    358,
    77
   ],
@@ -667,19 +667,12 @@
   "NHKW4sOSwT0"
  ],
  "range": [
-  "2026-12-07",
-  "2026-12-19"
+  "2026-12-08",
+  "2026-12-20"
  ],
  "latest_analytics_day": "2026-12-17",
- "lag_hours": 47.13,
+ "lag_hours": 49.85,
  "channel_days": {
-  "2026-12-07": {
-   "views": 4256,
-   "engagedViews": 1728,
-   "minutes": 6799,
-   "avgDuration": 224,
-   "avgViewPct": 31.27
-  },
   "2026-12-08": {
    "views": 4496,
    "engagedViews": 1837,
@@ -753,11 +746,6 @@
  },
  "video_days": {
   "2eybwTBhkPE": {
-   "2026-12-07": {
-    "views": 52,
-    "engagedViews": 29,
-    "avgViewPct": 22.72
-   },
    "2026-12-08": {
     "views": 60,
     "engagedViews": 25,
@@ -810,11 +798,6 @@
    }
   },
   "3MtsASdntAc": {
-   "2026-12-07": {
-    "views": 5,
-    "engagedViews": 4,
-    "avgViewPct": 1.08
-   },
    "2026-12-08": {
     "views": 2,
     "engagedViews": 2,
@@ -862,11 +845,6 @@
    }
   },
   "4X5lLrOu4GE": {
-   "2026-12-07": {
-    "views": 53,
-    "engagedViews": 20,
-    "avgViewPct": 38.93
-   },
    "2026-12-08": {
     "views": 69,
     "engagedViews": 24,
@@ -919,11 +897,6 @@
    }
   },
   "625qC8XCMm8": {
-   "2026-12-07": {
-    "views": 23,
-    "engagedViews": 7,
-    "avgViewPct": 22.51
-   },
    "2026-12-08": {
     "views": 12,
     "engagedViews": 6,
@@ -976,11 +949,6 @@
    }
   },
   "635ZL8nTsD8": {
-   "2026-12-07": {
-    "views": 131,
-    "engagedViews": 52,
-    "avgViewPct": 23.86
-   },
    "2026-12-08": {
     "views": 169,
     "engagedViews": 78,
@@ -1033,11 +1001,6 @@
    }
   },
   "JO2JSj3JU48": {
-   "2026-12-07": {
-    "views": 222,
-    "engagedViews": 126,
-    "avgViewPct": 23.36
-   },
    "2026-12-08": {
     "views": 191,
     "engagedViews": 119,
@@ -1090,11 +1053,6 @@
    }
   },
   "LrIr93kC9mc": {
-   "2026-12-07": {
-    "views": 43,
-    "engagedViews": 28,
-    "avgViewPct": 16.18
-   },
    "2026-12-08": {
     "views": 63,
     "engagedViews": 28,
@@ -1147,11 +1105,6 @@
    }
   },
   "NHKW4sOSwT0": {
-   "2026-12-07": {
-    "views": 14,
-    "engagedViews": 13,
-    "avgViewPct": 58.7
-   },
    "2026-12-08": {
     "views": 5,
     "engagedViews": 2,
@@ -1204,11 +1157,6 @@
    }
   },
   "Q5-kOGAdBmI": {
-   "2026-12-07": {
-    "views": 1490,
-    "engagedViews": 488,
-    "avgViewPct": 37.49
-   },
    "2026-12-08": {
     "views": 1679,
     "engagedViews": 585,
@@ -1261,11 +1209,6 @@
    }
   },
   "UEDeuUouDmQ": {
-   "2026-12-07": {
-    "views": 4,
-    "engagedViews": 1,
-    "avgViewPct": 0.28
-   },
    "2026-12-08": {
     "views": 12,
     "engagedViews": 9,
@@ -1318,11 +1261,6 @@
    }
   },
   "XDd4u2xnRtE": {
-   "2026-12-07": {
-    "views": 244,
-    "engagedViews": 88,
-    "avgViewPct": 39.14
-   },
    "2026-12-08": {
     "views": 257,
     "engagedViews": 87,
@@ -1375,11 +1313,6 @@
    }
   },
   "ZUuudT9Vn_w": {
-   "2026-12-07": {
-    "views": 189,
-    "engagedViews": 98,
-    "avgViewPct": 31.16
-   },
    "2026-12-08": {
     "views": 202,
     "engagedViews": 107,
@@ -1432,11 +1365,6 @@
    }
   },
   "d3PVbDSP8m8": {
-   "2026-12-07": {
-    "views": 23,
-    "engagedViews": 13,
-    "avgViewPct": 46.77
-   },
    "2026-12-08": {
     "views": 62,
     "engagedViews": 31,
@@ -1489,11 +1417,6 @@
    }
   },
   "f-tug0l-d7U": {
-   "2026-12-07": {
-    "views": 19,
-    "engagedViews": 15,
-    "avgViewPct": 21.4
-   },
    "2026-12-08": {
     "views": 23,
     "engagedViews": 20,
@@ -1546,11 +1469,6 @@
    }
   },
   "gRPJd1xSRyo": {
-   "2026-12-07": {
-    "views": 938,
-    "engagedViews": 328,
-    "avgViewPct": 44.94
-   },
    "2026-12-08": {
     "views": 966,
     "engagedViews": 337,
@@ -1603,11 +1521,6 @@
    }
   },
   "swaKs3uM4NQ": {
-   "2026-12-07": {
-    "views": 17,
-    "engagedViews": 6,
-    "avgViewPct": 22.76
-   },
    "2026-12-08": {
     "views": 18,
     "engagedViews": 8,
@@ -1660,11 +1573,6 @@
    }
   },
   "vvNXOJUfg3I": {
-   "2026-12-07": {
-    "views": 162,
-    "engagedViews": 95,
-    "avgViewPct": 30.9
-   },
    "2026-12-08": {
     "views": 177,
     "engagedViews": 112,
@@ -1717,11 +1625,6 @@
    }
   },
   "waKgJnhaubs": {
-   "2026-12-07": {
-    "views": 104,
-    "engagedViews": 46,
-    "avgViewPct": 35.98
-   },
    "2026-12-08": {
     "views": 108,
     "engagedViews": 44,
@@ -1774,11 +1677,6 @@
    }
   },
   "zzrOxIMm4BI": {
-   "2026-12-07": {
-    "views": 8,
-    "engagedViews": 3,
-    "avgViewPct": 34.93
-   },
    "2026-12-08": {
     "views": 7,
     "engagedViews": 1,
@@ -1839,52 +1737,6 @@
   }
  },
  "traffic_days": {
-  "2026-12-07": {
-   "NO_LINK_OTHER": {
-    "views": 140,
-    "engagedViews": 130
-   },
-   "SUBSCRIBER": {
-    "views": 2225,
-    "engagedViews": 718
-   },
-   "YT_CHANNEL": {
-    "views": 78,
-    "engagedViews": 45
-   },
-   "YT_SEARCH": {
-    "views": 1478,
-    "engagedViews": 524
-   },
-   "RELATED_VIDEO": {
-    "views": 224,
-    "engagedViews": 214
-   },
-   "YT_OTHER_PAGE": {
-    "views": 44,
-    "engagedViews": 34
-   },
-   "EXT_URL": {
-    "views": 24,
-    "engagedViews": 23
-   },
-   "ANNOTATION": {
-    "views": 2,
-    "engagedViews": 2
-   },
-   "PLAYLIST": {
-    "views": 23,
-    "engagedViews": 23
-   },
-   "END_SCREEN": {
-    "views": 17,
-    "engagedViews": 15
-   },
-   "SHORTS": {
-    "views": 1,
-    "engagedViews": 0
-   }
-  },
   "2026-12-08": {
    "NO_LINK_OTHER": {
     "views": 149,
@@ -2342,10 +2194,9 @@
    }
   }
  },
- "_last_full": "2026-12-19T23:07:53+00:00",
+ "_last_full": "2026-12-20T01:50:52+00:00",
  "_last_ping": "2026-12-19T23:07:53+00:00",
  "_rates": [
-  229.54,
   278.16,
   135.38,
   179.09,
@@ -2356,6 +2207,7 @@
   123.19,
   111.98,
   162.09,
-  66.23
+  66.23,
+  153.88
  ]
 }
