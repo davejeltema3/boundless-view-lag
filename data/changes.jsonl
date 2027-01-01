@@ -262,3 +262,4 @@
 {"ts": "2026-12-30T07:14:10+00:00", "changes": ["REVISED 2026-12-25 avgViewPct: 27.88 -> 27.95"]}
 {"ts": "2026-12-30T23:49:08+00:00", "changes": ["NEW DAY 2026-12-28 appeared (lag 47.82h) -- views 6,378 / engaged 2,543 / gap 60.1% / avg view % 33.15", "REVISED 2026-12-26 views: 4,077 -> 4,046 (-31)", "REVISED 2026-12-26 engagedViews: 1,534 -> 1,522 (-12)"]}
 {"ts": "2026-12-31T22:14:40+00:00", "changes": ["NEW DAY 2026-12-29 appeared (lag 46.24h) -- views 6,722 / engaged 2,792 / gap 58.5% / avg view % 32.13", "REVISED 2026-12-27 views: 5,858 -> 5,783 (-75)", "REVISED 2026-12-27 engagedViews: 2,319 -> 2,288 (-31)"]}
+{"ts": "2027-01-01T02:44:46+00:00", "changes": ["REVISED 2026-12-26 avgViewPct: 30.66 -> 30.68", "REVISED 2026-12-27 avgViewPct: 32.65 -> 32.59"]}
